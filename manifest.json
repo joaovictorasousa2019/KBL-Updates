@@ -22,39 +22,9 @@
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/conciliador-contabil/version.json?v=3.23.12"
     },
     {
-      "app_id": "irpj-csll",
-      "name": "KBL IRPJ e CSLL",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/irpj-csll/version.json?v=4.0.26"
-    },
-    {
       "app_id": "fechamento-contabil",
       "name": "KBL Fechamento Contábil",
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/version.json?v=2.16"
-    },
-    {
-      "app_id": "ecac",
-      "name": "KBL eCAC",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/ecac/version.json"
-    },
-    {
-      "app_id": "balancete-inteligente",
-      "name": "KBL Balancete Inteligente",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/balancete-inteligente/version.json?v=14.16"
-    },
-    {
-      "app_id": "auditor-nfse",
-      "name": "KBL Auditor de NFS-e",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/auditor-nfse/version.json?v=2.5.3"
-    },
-    {
-      "app_id": "dominio-api",
-      "name": "KBL Domínio API",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/dominio-api/version.json"
-    },
-    {
-      "app_id": "kbl-coletor",
-      "name": "KBL COLETOR",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/kbl-coletor/version.json"
     },
     {
       "app_id": "demonstracoes-financeiras",
@@ -70,16 +40,6 @@
       "app_id": "kbl-agenda",
       "name": "KBL Agenda",
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/kbl-agenda/version.json?v=1.6.19"
-    },
-    {
-      "app_id": "imobilizado-new-line",
-      "name": "KBL Imobilizado e Depreciação | New Line",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/imobilizado-new-line/version.json?v=1.2.0"
-    },
-    {
-      "app_id": "intercompany-grupo",
-      "name": "KBL Intercompany | Grupo Empresarial",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/intercompany-grupo/version.json?v=1.0.1"
     }
   ],
   "package_repository": {
@@ -88,5 +48,5 @@
     "visibility": "private",
     "auth": "github-cli"
   },
-  "revision": "2026-11-30-comparativo-despesas-3.9.75"
+  "revision": "2026-11-30-retirada-oito-aplicativos"
 }

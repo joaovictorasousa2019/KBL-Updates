@@ -7,7 +7,6 @@ Repositório central de distribuição e controle de versões dos aplicativos KB
 - `manifest.json`: catálogo central dos aplicativos.
 - `apps/comparativo-despesas/version.json`: versão do KBL Comparativo de Despesas.
 - `apps/composicao-saldos/version.json`: versão do KBL Composição de Saldos.
-- `apps/irpj-csll/version.json`: versão do KBL IRPJ e CSLL.
 - `apps/fechamento-contabil/version.json`: versão do KBL Fechamento Contábil.
 
 ## Fluxo de atualização
