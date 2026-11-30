@@ -3,25 +3,25 @@
   "app_id": "comparativo-despesas",
   "name": "KBL Comparativo de Despesas",
   "channel": "stable",
-  "version": "3.9.74",
+  "version": "3.9.75",
   "published": true,
   "download_url": "",
-  "sha256": "f0c69df838cb70ae92fb3eae43859db0f6c8d33a76ee7775a7035d523615015e",
-  "file_name": "KBL_Comparativo_Despesas_v3_9_74.zip",
-  "published_at": "2026-11-30T14:46:50Z",
+  "sha256": "8d11d4377a637d39777f9563ec5f5b178eedc35c60d35fc65fe04dabfe805447",
+  "file_name": "KBL_Comparativo_Despesas_v3_9_75.zip",
+  "published_at": "2026-11-30T15:00:09Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Motor crítico: comparação de fornecedores, notas, fretes, tarifas bancárias por natureza e movimentos compensatórios com ponte conciliada.",
-    "Provisões por funcionário: admissão, estornos da competência anterior e atual, separação entre valor bruto e líquido quando o Razão confirma a contabilização.",
-    "Folha: descontos de faltas/DSR nos dois meses e competência dinâmica; sem Extrato Mensal, fatos documentados nas provisões não são tratados como rubricas comprovadas.",
-    "Preserva layout Abertura, saldos, critérios de materialidade e justificativas manuais. Sem inferir desligamentos ou causas econômicas não documentadas.",
-    "407 testes automatizados aprovados em GitHub Actions; interface Windows e reprocessamento integral do caso real da Faculdade CDPI ainda não testados diretamente."
+    "Reconhecimento de históricos Domínio com ou sem NF, notas longas, fornecedores normalizados, tarifas por natureza e energia por unidade.",
+    "Taxas por finalidade, desconto financeiro por origem, rendimentos por aplicação RDC e fretes identificados pelo histórico.",
+    "Estornos, provisões por funcionário, depreciação retroativa e ajustes IRPJ/CSLL quando conciliados aos lançamentos.",
+    "Preserva layout Abertura, saldos, materialidade e justificativas manuais. Reduz ruído nas justificativas por relevância da contribuição.",
+    "417 testes automatizados aprovados. Reteste local dos módulos com adaptador de leitura: 68 contas conciliadas e 42 justificativas geradas. Interface Windows e fluxo completo de importação ainda não testados diretamente."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/comparativo-despesas/3.9.74/KBL_Comparativo_Despesas_v3_9_74.zip",
+    "path": "packages/comparativo-despesas/3.9.75/KBL_Comparativo_Despesas_v3_9_75.zip",
     "auth": "github-cli"
   }
 }
