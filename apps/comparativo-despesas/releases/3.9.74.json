@@ -1,0 +1,27 @@
+{
+  "schema_version": 3,
+  "app_id": "comparativo-despesas",
+  "name": "KBL Comparativo de Despesas",
+  "channel": "stable",
+  "version": "3.9.74",
+  "published": true,
+  "download_url": "",
+  "sha256": "f0c69df838cb70ae92fb3eae43859db0f6c8d33a76ee7775a7035d523615015e",
+  "file_name": "KBL_Comparativo_Despesas_v3_9_74.zip",
+  "published_at": "2026-11-30T14:46:50Z",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Motor crítico: comparação de fornecedores, notas, fretes, tarifas bancárias por natureza e movimentos compensatórios com ponte conciliada.",
+    "Provisões por funcionário: admissão, estornos da competência anterior e atual, separação entre valor bruto e líquido quando o Razão confirma a contabilização.",
+    "Folha: descontos de faltas/DSR nos dois meses e competência dinâmica; sem Extrato Mensal, fatos documentados nas provisões não são tratados como rubricas comprovadas.",
+    "Preserva layout Abertura, saldos, critérios de materialidade e justificativas manuais. Sem inferir desligamentos ou causas econômicas não documentadas.",
+    "407 testes automatizados aprovados em GitHub Actions; interface Windows e reprocessamento integral do caso real da Faculdade CDPI ainda não testados diretamente."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/comparativo-despesas/3.9.74/KBL_Comparativo_Despesas_v3_9_74.zip",
+    "auth": "github-cli"
+  }
+}
