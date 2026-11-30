@@ -30,7 +30,7 @@ assert ns["archived_ids"](fake) == {"kbl-agenda"}
 for app_id in retired:
     assert ns["candidate"](fake, app_id) is None
     try:
-        ns["_publish_package"](fake, app_id, "unused.zip")
+        ns["_publish_package"](fake, app_id, "1.0.0", "unused.zip")
     except RuntimeError as exc:
         assert "descontinuado" in str(exc)
     else:
