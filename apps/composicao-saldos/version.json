@@ -3,25 +3,24 @@
   "app_id": "composicao-saldos",
   "name": "KBL Composição Patrimonial",
   "channel": "stable",
-  "version": "80",
+  "version": "81",
   "published": true,
   "download_url": "",
-  "sha256": "4e320e1116dc6e46bbf03acbbd2a3feec9b6b8677d7ee4787de210d38187cee5",
-  "file_name": "KBL_ComposicaoPatrimonial_v80.zip",
-  "published_at": "2026-11-27T17:22:43.804Z",
+  "sha256": "5f55b4745098d17190e6c2b60640048b417e4ecd64d1c8f5f3eff8394ec415ec",
+  "file_name": "KBL_ComposicaoPatrimonial_v81.zip",
+  "published_at": "2026-12-01T13:34:00Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Clientes: composição pelo saldo final do relatório financeiro quando informado, sem transportar movimentos brutos; integração analítica preservada.",
-    "Tributos a recuperar e compensar: saldo acumulado líquido, com histórico específico.",
-    "Fornecedores: conciliação existente preservada; saldo sem conciliação analítica suficiente identificado como a conciliar, sem aprovação automática.",
-    "Anexos facultativos e demais regras v79 preservados.",
-    "Compilação e regressões v77-v80 aprovadas no GitHub Actions."
+    "Exportação no padrão da planilha aprovada no SIK: Débito e Crédito separados em todas as fichas, inclusive contas documentais e redutoras.",
+    "Aba Balancete e referências padronizadas; natureza e tipo preservados no plano de contas.",
+    "Saldo líquido documental, partidas abertas e validações anteriores preservados. Datas ausentes identificadas como referência da competência.",
+    "Compilação e regressões v77–v80 e testes de exportação e releitura XLSX aprovados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/composicao-saldos/80/KBL_ComposicaoPatrimonial_v80.zip",
+    "path": "packages/composicao-saldos/81/KBL_ComposicaoPatrimonial_v81.zip",
     "auth": "github-cli"
   }
 }
