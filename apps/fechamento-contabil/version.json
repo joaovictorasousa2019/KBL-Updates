@@ -3,26 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.16",
+  "version": "2.17",
   "published": true,
   "download_url": "",
-  "sha256": "4e9f1f27d7b6833781f1cd42d9edc5e3ca3aae107750a11247c56c1840af6e6e",
-  "file_name": "KBL_Fechamento_Contabil_v2_16_Lembrete.zip",
-  "published_at": "2026-11-10T19:17:27.062Z",
+  "sha256": "38a373191c3c63165df816feba1ac4281349e76cb14bc7ebd677587d48103d76",
+  "file_name": "KBL_Fechamento_Contabil_v2_17_Grupo_Automacao.zip",
+  "published_at": "2026-12-01T11:40:11.000Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Padronizado o nome da cobrança para Lembrete de Movimentação Contábil, com texto cordial e objetivo; modelo de lembrete editável por empresa.",
-    "Solicitação inicial com assunto Movimentação Contábil {competencia} — {empresa_curta}.",
-    "Novos e-mails Microsoft 365 não exibem código KBL no assunto: vínculo de respostas por ID imutável, conversationId e remetente autorizado.",
-    "Eventos e e-mails antigos permanecem rastreáveis com o código KBL original; Outlook clássico mantém a tag por compatibilidade.",
-    "Mantém assinatura HTML, fonte Arial 13 px, apelidos e demais configurações existentes.",
-    "Testes Windows, Graph, PKCE e simulação de respostas concluídos; autenticação/recebimento real no tenant KBL ainda requer conferência."
+    "Prévia de e-mail e teste exclusivamente para a conta Microsoft 365 remetente, sem cópias ou alteração de pendências.",
+    "Solicitação conjunta configurável por grupo; APLIC 13 e APLIC 28 podem compartilhar e-mail e acompanhamento, preservando históricos individuais anteriores.",
+    "Automação mensal opcional da competência anterior, dia e horário configuráveis, com teste prévio, confirmação de destinatários e proteção contra duplicidade.",
+    "Envio automático exige aplicativo aberto (inclusive na bandeja), Microsoft 365 conectado e configuração aprovada; alterações exigem novo teste.",
+    "Pacote compilado após testes simulados; autenticação e envio real não executados durante validação."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.16/KBL_Fechamento_Contabil_v2_16_Lembrete.zip",
+    "path": "packages/fechamento-contabil/2.17/KBL_Fechamento_Contabil_v2_17_Grupo_Automacao.zip",
     "auth": "github-cli"
   }
 }
