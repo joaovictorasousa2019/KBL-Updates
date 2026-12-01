@@ -3,25 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.17",
+  "version": "2.18",
   "published": true,
   "download_url": "",
-  "sha256": "38a373191c3c63165df816feba1ac4281349e76cb14bc7ebd677587d48103d76",
-  "file_name": "KBL_Fechamento_Contabil_v2_17_Grupo_Automacao.zip",
-  "published_at": "2026-12-01T11:40:11.000Z",
+  "sha256": "d8b6e788e252fe6f18596c5dc3846850d4440684381d74f1960328672eebfbd3",
+  "file_name": "KBL_Fechamento_Contabil_v2_18_Grupo_Atual.zip",
+  "published_at": "2026-12-01T12:21:45.000Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Prévia de e-mail e teste exclusivamente para a conta Microsoft 365 remetente, sem cópias ou alteração de pendências.",
-    "Solicitação conjunta configurável por grupo; APLIC 13 e APLIC 28 podem compartilhar e-mail e acompanhamento, preservando históricos individuais anteriores.",
-    "Automação mensal opcional da competência anterior, dia e horário configuráveis, com teste prévio, confirmação de destinatários e proteção contra duplicidade.",
-    "Envio automático exige aplicativo aberto (inclusive na bandeja), Microsoft 365 conectado e configuração aprovada; alterações exigem novo teste.",
-    "Pacote compilado após testes simulados; autenticação e envio real não executados durante validação."
+    "Corrige solicitação conjunta na competência atual quando existe histórico individual.",
+    "APLIC 13 e APLIC 28 aparecem juntas no assunto, corpo e prévia; histórico individual anterior preservado.",
+    "Rascunhos individuais anteriores bloqueados no fluxo conjunto; tentativas não confirmadas exigem conferência.",
+    "Automação mensal configurável na competência atual após teste conjunto; mantém proteção contra duplicidade.",
+    "Compilação e testes simulados concluídos; envio real não executado durante validação."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.17/KBL_Fechamento_Contabil_v2_17_Grupo_Automacao.zip",
+    "path": "packages/fechamento-contabil/2.18/KBL_Fechamento_Contabil_v2_18_Grupo_Atual.zip",
     "auth": "github-cli"
   }
 }
