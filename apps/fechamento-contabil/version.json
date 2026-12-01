@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.19",
+  "version": "2.20",
   "published": true,
   "download_url": "",
-  "sha256": "e1c58aaa6f16f8bd688965d288beb996bc1a7a45acbc24a532a08585302b4a67",
-  "file_name": "KBL_Fechamento_Contabil_v2_19_Teste_Legado.zip",
-  "published_at": "2026-12-01T12:31:00.000Z",
+  "sha256": "542d0ea6607a455a5e5d308c0d0b7f4f08b2d2dc6a1ffdf8a743ee364f083840",
+  "file_name": "KBL_Fechamento_Contabil_v2_20_Destinatarios_Teste.zip",
+  "published_at": "2026-12-01T12:41:10.498Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Classificação de solicitações anteriores enviadas apenas para teste, preservando histórico.",
-    "Libera solicitação oficial quando não existe outro envio real pendente.",
-    "Protege destinatários reais cadastrados e mantém bloqueio de duplicidade.",
-    "Mantém solicitação conjunta e automação mensal. Envio real não executado na validação."
+    "Corrige classificação de teste anterior considerando somente os destinatários oficiais ativos da solicitação atual.",
+    "Configurações individuais antigas do grupo não bloqueiam a classificação de teste; conflito com destinatário oficial atual continua bloqueado.",
+    "Preserva histórico, solicitações conjuntas, automação e proteção contra duplicidade.",
+    "Pacote gerado após testes simulados; envio real não executado na validação."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.19/KBL_Fechamento_Contabil_v2_19_Teste_Legado.zip",
+    "path": "packages/fechamento-contabil/2.20/KBL_Fechamento_Contabil_v2_20_Destinatarios_Teste.zip",
     "auth": "github-cli"
   }
 }
