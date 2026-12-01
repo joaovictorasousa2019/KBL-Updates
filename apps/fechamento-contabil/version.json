@@ -3,25 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.18",
+  "version": "2.19",
   "published": true,
   "download_url": "",
-  "sha256": "d8b6e788e252fe6f18596c5dc3846850d4440684381d74f1960328672eebfbd3",
-  "file_name": "KBL_Fechamento_Contabil_v2_18_Grupo_Atual.zip",
-  "published_at": "2026-12-01T12:21:45.000Z",
+  "sha256": "e1c58aaa6f16f8bd688965d288beb996bc1a7a45acbc24a532a08585302b4a67",
+  "file_name": "KBL_Fechamento_Contabil_v2_19_Teste_Legado.zip",
+  "published_at": "2026-12-01T12:31:00.000Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Corrige solicitação conjunta na competência atual quando existe histórico individual.",
-    "APLIC 13 e APLIC 28 aparecem juntas no assunto, corpo e prévia; histórico individual anterior preservado.",
-    "Rascunhos individuais anteriores bloqueados no fluxo conjunto; tentativas não confirmadas exigem conferência.",
-    "Automação mensal configurável na competência atual após teste conjunto; mantém proteção contra duplicidade.",
-    "Compilação e testes simulados concluídos; envio real não executado durante validação."
+    "Classificação de solicitações anteriores enviadas apenas para teste, preservando histórico.",
+    "Libera solicitação oficial quando não existe outro envio real pendente.",
+    "Protege destinatários reais cadastrados e mantém bloqueio de duplicidade.",
+    "Mantém solicitação conjunta e automação mensal. Envio real não executado na validação."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.18/KBL_Fechamento_Contabil_v2_18_Grupo_Atual.zip",
+    "path": "packages/fechamento-contabil/2.19/KBL_Fechamento_Contabil_v2_19_Teste_Legado.zip",
     "auth": "github-cli"
   }
 }
