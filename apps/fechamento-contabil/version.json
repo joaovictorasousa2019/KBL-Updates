@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.20",
+  "version": "2.21",
   "published": true,
   "download_url": "",
-  "sha256": "542d0ea6607a455a5e5d308c0d0b7f4f08b2d2dc6a1ffdf8a743ee364f083840",
-  "file_name": "KBL_Fechamento_Contabil_v2_20_Destinatarios_Teste.zip",
-  "published_at": "2026-12-01T12:41:10.498Z",
+  "sha256": "e09f2b76d097bcbca240f7f7ed88a99b815bda648631b4b58cec658605cb56cc",
+  "file_name": "KBL_Fechamento_Contabil_v2_21_OneDrive.zip",
+  "published_at": "2026-12-02T19:03:56Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Corrige classificação de teste anterior considerando somente os destinatários oficiais ativos da solicitação atual.",
-    "Configurações individuais antigas do grupo não bloqueiam a classificação de teste; conflito com destinatário oficial atual continua bloqueado.",
-    "Preserva histórico, solicitações conjuntas, automação e proteção contra duplicidade.",
-    "Pacote gerado após testes simulados; envio real não executado na validação."
+    "Novo layout com abas Visão geral, Documentos e Baixa de tarefas.",
+    "Monitoramento local do OneDrive por empresa e competência, descoberta de grupos e confirmação de vínculos.",
+    "Baixa de tarefas em lote com regras de dependência e histórico preservados.",
+    "Testes automatizados aprovados no Windows; sincronização real do OneDrive, avisos nativos e interface visual ainda precisam de validação no computador do usuário."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.20/KBL_Fechamento_Contabil_v2_20_Destinatarios_Teste.zip",
+    "path": "packages/fechamento-contabil/2.21/KBL_Fechamento_Contabil_v2_21_OneDrive.zip",
     "auth": "github-cli"
   }
 }
