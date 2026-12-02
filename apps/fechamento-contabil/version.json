@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.23",
+  "version": "2.24",
   "published": true,
   "download_url": "",
-  "sha256": "cc0218c11469d0e1ef700993e766c1987ef15cc310aebf11bb37b7c766298f96",
-  "file_name": "KBL_Fechamento_Contabil_v2_23_Dashboard.zip",
-  "published_at": "2026-12-02T19:50:04Z",
+  "sha256": "e35735f166424856c7f4ecf4d5ed33f3f56bec8be5f40c1c8586b8f32a543915",
+  "file_name": "KBL_Fechamento_Contabil_v2_24_Inventario.zip",
+  "published_at": "2026-12-02T20:58:07Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Visão geral exclusivamente gerencial: rosca de situação, barras por grupo, progresso por empresa, pendências prioritárias e indicadores OneDrive.",
-    "Aba Fechamento independente com empresas, etapas e pendências. Navegação lateral simplificada.",
-    "Documentos, baixa de tarefas, histórico e automação de e-mails preservados.",
-    "Testes Windows aprovados; sincronização OneDrive e envio real não executados."
+    "Inventário por competência com arquivos existentes, inclusive anteriores à ativação.",
+    "Verificar agora apresenta resumo explícito e situação individual por empresa: pasta vazia, ausente, sem vínculo ou falha de acesso.",
+    "Preserva histórico de novos e alterados, monitoramento automático e funções de fechamento.",
+    "Testes simulados e interface Tk no Windows aprovados; acesso ao OneDrive real ainda não validado."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.23/KBL_Fechamento_Contabil_v2_23_Dashboard.zip",
+    "path": "packages/fechamento-contabil/2.24/KBL_Fechamento_Contabil_v2_24_Inventario.zip",
     "auth": "github-cli"
   }
 }
