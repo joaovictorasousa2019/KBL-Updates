@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.21",
+  "version": "2.22",
   "published": true,
   "download_url": "",
-  "sha256": "e09f2b76d097bcbca240f7f7ed88a99b815bda648631b4b58cec658605cb56cc",
-  "file_name": "KBL_Fechamento_Contabil_v2_21_OneDrive.zip",
-  "published_at": "2026-12-02T19:03:56Z",
+  "sha256": "f8439197e21e233110e541fabfe39d69d1889bc965ec7a619773d56612a66e2e",
+  "file_name": "KBL_Fechamento_Contabil_v2_22_Layout_Flavios.zip",
+  "published_at": "2026-12-02T19:16:03Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Novo layout com abas Visão geral, Documentos e Baixa de tarefas.",
-    "Monitoramento local do OneDrive por empresa e competência, descoberta de grupos e confirmação de vínculos.",
-    "Baixa de tarefas em lote com regras de dependência e histórico preservados.",
-    "Testes automatizados aprovados no Windows; sincronização real do OneDrive, avisos nativos e interface visual ainda precisam de validação no computador do usuário."
+    "Identidade visual inspirada no KBL Gestão do Imobilizado Flávios v2.9.3: menu lateral bordô, logotipo, slogan, cartões e barra de progresso.",
+    "Temas claro e escuro, navegação entre Visão geral, Documentos e Baixa de tarefas.",
+    "Preserva monitoramento OneDrive, descoberta de grupos, histórico, dependências de tarefas e automação de e-mails.",
+    "Compilação Windows e testes de navegação Tk aprovados. Sincronização OneDrive e envio real não executados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.21/KBL_Fechamento_Contabil_v2_21_OneDrive.zip",
+    "path": "packages/fechamento-contabil/2.22/KBL_Fechamento_Contabil_v2_22_Layout_Flavios.zip",
     "auth": "github-cli"
   }
 }
