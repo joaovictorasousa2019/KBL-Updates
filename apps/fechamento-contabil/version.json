@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.25",
+  "version": "2.26",
   "published": true,
   "download_url": "",
-  "sha256": "ab6d975b44952e770f0c471efcab7d060db9f7224af908b9b12883b8ad2d1a0c",
-  "file_name": "KBL_Fechamento_Contabil_v2_25_Respostas.zip",
-  "published_at": "2026-12-03T11:22:01Z",
+  "sha256": "93c79c9b4da67687d814f44a6a7625cc7c1784a8b22f9d8a8a0864e82189f14c",
+  "file_name": "KBL_Fechamento_Contabil_v2_26_Previa.zip",
+  "published_at": "2026-12-03T11:27:28Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Consulta automática de respostas Outlook a cada dois minutos, via integração Microsoft 365 existente ou Outlook clássico.",
-    "Central de Documentação com aba E-mails, status, anexos e consulta manual. Solicitações conjuntas atualizadas sem duplicidade.",
-    "Inventário OneDrive distingue empresas atendidas via e-mail; documentos completos exigem conferência humana.",
-    "Compilação e testes simulados aprovados; Outlook e OneDrive reais não executados."
+    "Prévia de respostas recebidas em Documentos > E-mails, por botão ou duplo clique.",
+    "Exibição de assunto, remetente, data, corpo em texto e nomes dos anexos, sem abrir o Outlook.",
+    "Consulta de leitura à mensagem selecionada; não envia e-mails nem baixa anexos.",
+    "Compilação e testes simulados Graph aprovados; visualização na conta real e Outlook clássico não testados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.25/KBL_Fechamento_Contabil_v2_25_Respostas.zip",
+    "path": "packages/fechamento-contabil/2.26/KBL_Fechamento_Contabil_v2_26_Previa.zip",
     "auth": "github-cli"
   }
 }
