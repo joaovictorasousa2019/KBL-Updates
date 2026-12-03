@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.26",
+  "version": "2.27",
   "published": true,
   "download_url": "",
-  "sha256": "93c79c9b4da67687d814f44a6a7625cc7c1784a8b22f9d8a8a0864e82189f14c",
-  "file_name": "KBL_Fechamento_Contabil_v2_26_Previa.zip",
-  "published_at": "2026-12-03T11:27:28Z",
+  "sha256": "376d1608af999896835f1fc4b832e006be69d2056b7b25059a50e793ca1b8ba4",
+  "file_name": "KBL_Fechamento_Contabil_v2_27_Previa_Direta.zip",
+  "published_at": "2026-12-03T12:43:35Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Prévia de respostas recebidas em Documentos > E-mails, por botão ou duplo clique.",
-    "Exibição de assunto, remetente, data, corpo em texto e nomes dos anexos, sem abrir o Outlook.",
-    "Consulta de leitura à mensagem selecionada; não envia e-mails nem baixa anexos.",
-    "Compilação e testes simulados Graph aprovados; visualização na conta real e Outlook clássico não testados."
+    "Duplo clique na empresa via e-mail no Inventário abre a resposta mais recente da competência.",
+    "Aplic 13 e Aplic 28 compartilham a prévia do grupo, preservando histórico e vínculos.",
+    "Duplo clique também funciona na lista de grupos da aba E-mails. Histórico individual de respostas preservado.",
+    "Compilação e testes simulados aprovados; consulta ao Outlook real não executada."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.26/KBL_Fechamento_Contabil_v2_26_Previa.zip",
+    "path": "packages/fechamento-contabil/2.27/KBL_Fechamento_Contabil_v2_27_Previa_Direta.zip",
     "auth": "github-cli"
   }
 }
