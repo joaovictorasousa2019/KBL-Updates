@@ -3,24 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.27",
+  "version": "2.28",
   "published": true,
   "download_url": "",
-  "sha256": "376d1608af999896835f1fc4b832e006be69d2056b7b25059a50e793ca1b8ba4",
-  "file_name": "KBL_Fechamento_Contabil_v2_27_Previa_Direta.zip",
-  "published_at": "2026-12-03T12:43:35Z",
+  "sha256": "c9cafb017bc850570d280e64a59d1898c91d4a887dbc785d833ede51c0fd19f0",
+  "file_name": "KBL_Fechamento_Contabil_v2_28_Frentes.zip",
+  "published_at": "2026-12-07T11:14:00Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Duplo clique na empresa via e-mail no Inventário abre a resposta mais recente da competência.",
-    "Aplic 13 e Aplic 28 compartilham a prévia do grupo, preservando histórico e vínculos.",
-    "Duplo clique também funciona na lista de grupos da aba E-mails. Histórico individual de respostas preservado.",
-    "Compilação e testes simulados aprovados; consulta ao Outlook real não executada."
+    "Minha carteira mantém o fechamento, documentos e baixas originais.",
+    "Meu dia consolida as atividades da carteira, apoios e projetos; bloqueios separados.",
+    "Apoio operacional e projetos com cadastro, prazo, prioridade, horas e situação; não alteram os indicadores da carteira.",
+    "Produtividade por frente e competência, com exportação CSV para Excel.",
+    "Testes automatizados aprovados; Outlook real e envio real não executados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.27/KBL_Fechamento_Contabil_v2_27_Previa_Direta.zip",
+    "path": "packages/fechamento-contabil/2.28/KBL_Fechamento_Contabil_v2_28_Frentes.zip",
     "auth": "github-cli"
   }
 }
