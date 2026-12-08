@@ -1,0 +1,174 @@
+name: Build Flavios offline runtime installer (Inno Setup)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-flavios-portable-runtime.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: 'x64'
+      - name: Prepare runtime and launcher
+        shell: pwsh
+        run: |
+          python -m pip install --disable-pip-version-check pyinstaller
+          $source = (python -c "import sys; print(sys.base_prefix)").Trim()
+          $dest = Join-Path (Get-Location) "runtime"
+          New-Item -ItemType Directory -Force $dest | Out-Null
+          robocopy $source $dest /E /XD __pycache__ .git /XF *.pyc /NFL /NDL /NJH /NJS /NP
+          if ($LASTEXITCODE -ge 8) { throw "Python runtime copy failed" }
+          $global:LASTEXITCODE = 0
+          python -m pip install --disable-pip-version-check --target "$dest\Lib\site-packages" "PySide6-Essentials==6.8.3"
+          if ($LASTEXITCODE -ne 0) { throw "Qt installation failed" }
+          $env:PYTHONNOUSERSITE = '1'
+          $env:QT_QPA_PLATFORM = 'offscreen'
+          & "$dest\python.exe" -I -c "import sys, pathlib, tkinter, ssl; from PySide6.QtWidgets import QApplication; app=QApplication([]); print(sys.base_prefix); assert pathlib.Path(sys.base_prefix).resolve()==pathlib.Path(sys.executable).resolve().parent; print(tkinter.Tcl().eval('info patchlevel')); print(ssl.OPENSSL_VERSION)"
+          if ($LASTEXITCODE -ne 0) { throw "Portable runtime test failed" }
+          Remove-Item Env:QT_QPA_PLATFORM
+          @'
+          import os, sys, subprocess, ctypes
+          from pathlib import Path
+          root=Path(sys.executable).resolve().parent
+          runtime=root/'runtime'/'pythonw.exe'
+          entry=root/'KBL_Flavios_app_2.9.16'/'auto_update.pyw'
+          def msg(s): ctypes.windll.user32.MessageBoxW(None,str(s),'KBL Flavios',0x10)
+          try:
+              if not runtime.is_file() or not entry.is_file():
+                  raise FileNotFoundError('Instalacao incompleta. Execute o instalador oficial novamente.')
+              env={k:v for k,v in os.environ.items() if k.upper() not in ('PYTHONPATH','PYTHONHOME','KBL_FLAVIOS_DATA_ROOT')}
+              env.update(KBL_FLAVIOS_DATA_ROOT=str(root),PYTHONNOUSERSITE='1')
+              code=subprocess.call([str(runtime),str(entry),*sys.argv[1:]],cwd=root,env=env,creationflags=0x08000000)
+              if code not in (0,42): msg('Falha ao abrir. Consulte erro_inicializacao.log na pasta instalada.')
+          except Exception as e: msg(e)
+          '@ | Set-Content -Encoding UTF8 launcher.py
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --name "KBL Flavios" launcher.py
+          if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }
+          @'
+          import sys, hashlib, zipfile, os, shutil, tempfile, subprocess, datetime
+          from pathlib import Path
+          payload=Path(sys.argv[1]); root=Path(sys.argv[2]); digest=sys.argv[3]
+          if hashlib.sha256(payload.read_bytes()).hexdigest()!=digest:
+              raise ValueError('Payload SHA256 invalido')
+          root.mkdir(parents=True,exist_ok=True)
+          with tempfile.TemporaryDirectory(prefix='kbl_flavios_',dir=root) as temp:
+              stage=Path(temp)/'code'; stage.mkdir()
+              with zipfile.ZipFile(payload) as z:
+                  total=0
+                  for item in z.infolist():
+                      dest=(stage/item.filename).resolve()
+                      if not dest.is_relative_to(stage.resolve()) or '\\' in item.filename or item.filename.startswith('/'):
+                          raise ValueError('Caminho invalido')
+                      total+=item.file_size
+                      if total>100*1024*1024: raise ValueError('Pacote muito grande')
+                  z.extractall(stage)
+              for name in ('auto_update.pyw','iniciar.pyw','groups.py','grupos/flavios/base.json','grupos/flavios/contabil_outubro.json'):
+                  if not (stage/name).is_file(): raise FileNotFoundError(name)
+              isolated=Path(temp)/'test'; isolated.mkdir()
+              env={k:v for k,v in os.environ.items() if k.upper() not in ('PYTHONPATH','PYTHONHOME','KBL_FLAVIOS_DATA_ROOT')}
+              env.update(KBL_FLAVIOS_DATA_ROOT=str(isolated),PYTHONNOUSERSITE='1')
+              subprocess.run([sys.executable,str(stage/'iniciar.pyw'),'--self-test'],env=env,cwd=stage,check=True,timeout=180,creationflags=0x08000000)
+              if not (isolated/'verificacao_exe.log').read_text(encoding='utf-8').startswith('OK:'): raise ValueError('Self-test falhou')
+              backup=root/'backups_instalacao'/datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+              backup.mkdir(parents=True)
+              for name in ('grupos','dados.json','flavios_update.json','preferencias_visual.json'):
+                  src=root/name
+                  if src.is_dir(): shutil.copytree(src,backup/name)
+                  elif src.is_file(): shutil.copy2(src,backup/name)
+              final=root/'KBL_Flavios_app_2.9.16'
+              previous=backup/'codigo_anterior'
+              if final.exists(): final.rename(previous)
+              try: stage.rename(final)
+              except Exception:
+                  if previous.exists(): previous.rename(final)
+                  raise
+          '@ | Set-Content -Encoding UTF8 install_payload.py
+      - name: Build Inno Setup
+        shell: pwsh
+        run: |
+          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          if (-not (Test-Path $iscc)) { throw "Inno Setup missing" }
+          @'
+          [Setup]
+          AppId={{D59BFD66-3EE3-4A91-A6C2-2AAE1551EA90}
+          AppName=KBL Gestao do Imobilizado - Flavios
+          AppVersion=2.9.16
+          AppPublisher=KBL
+          DefaultDirName={localappdata}\Programs\KBL Gestao do Imobilizado Flavios
+          DefaultGroupName=KBL
+          PrivilegesRequired=lowest
+          ArchitecturesAllowed=x64compatible
+          ArchitecturesInstallIn64BitMode=x64compatible
+          Compression=lzma2/ultra64
+          SolidCompression=yes
+          WizardStyle=modern
+          DisableProgramGroupPage=yes
+          CloseApplications=yes
+          RestartApplications=no
+          OutputDir=output
+          OutputBaseFilename=KBL_Flavios_Setup_Offline_v2.9.16
+          VersionInfoVersion=2.9.16.0
+          VersionInfoCompany=KBL
+          VersionInfoDescription=KBL Flavios Windows Installer
+          UninstallDisplayIcon={app}\KBL Flavios.exe
+
+          [Files]
+          Source: "dist\KBL Flavios.exe"; DestDir: "{app}"; Flags: ignoreversion
+          Source: "runtime\*"; DestDir: "{app}\runtime"; Flags: ignoreversion recursesubdirs createallsubdirs
+          Source: "install_payload.py"; DestDir: "{tmp}"; Flags: deleteafterinstall
+
+          [Icons]
+          Name: "{autoprograms}\KBL Gestao do Imobilizado - Flavios"; Filename: "{app}\KBL Flavios.exe"; WorkingDir: "{app}"
+          Name: "{autodesktop}\KBL Gestao do Imobilizado - Flavios"; Filename: "{app}\KBL Flavios.exe"; WorkingDir: "{app}"
+
+          [Run]
+          Filename: "{app}\KBL Flavios.exe"; Description: "Abrir KBL Flavios"; Flags: nowait postinstall skipifsilent
+
+          [Code]
+          function PrepareToInstall(var NeedsRestart: Boolean): String;
+          var
+            Payload: String;
+          begin
+            Result := '';
+            Payload := ExpandConstant('{src}\KBL_Flavios_Payload.zip');
+            if not FileExists(Payload) then begin
+              Result := 'Extraia o ZIP completo. O arquivo KBL_Flavios_Payload.zip precisa estar ao lado do instalador.';
+              exit;
+            end;
+            if CompareText(GetSHA256OfFile(Payload), '8082d4d3747ea7690c23132fb14434fa3fb01f9c75587fc02a6db30dd5b1336e') <> 0 then
+              Result := 'Falha de integridade do pacote local.';
+          end;
+
+          procedure CurStepChanged(CurStep: TSetupStep);
+          var
+            RC: Integer;
+            Py, Payload: String;
+          begin
+            if CurStep = ssPostInstall then begin
+              Py := ExpandConstant('{app}\runtime\python.exe');
+              Payload := ExpandConstant('{src}\KBL_Flavios_Payload.zip');
+              if not Exec(Py, '-I "' + ExpandConstant('{tmp}\install_payload.py') + '" "' + Payload + '" "' + ExpandConstant('{app}') + '" 8082d4d3747ea7690c23132fb14434fa3fb01f9c75587fc02a6db30dd5b1336e', '', SW_HIDE, ewWaitUntilTerminated, RC) or (RC <> 0) then
+                RaiseException('Falha na verificacao do aplicativo. Codigo: ' + IntToStr(RC));
+            end;
+          end;
+          '@ | Set-Content -Encoding UTF8 KBL_Flavios.iss
+          & $iscc KBL_Flavios.iss
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup build failed" }
+          Get-FileHash "output\KBL_Flavios_Setup_Offline_v2.9.16.exe" -Algorithm SHA256
+      - name: Upload installer (no client data)
+        uses: actions/upload-artifact@v4
+        with:
+          name: KBL-Flavios-Offline-Setup-v2.9.16
+          path: output/KBL_Flavios_Setup_Offline_v2.9.16.exe
+          if-no-files-found: error
+          retention-days: 30
