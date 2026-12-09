@@ -1,0 +1,9 @@
+{
+  "app_id": "kbl-flavios-endividamento",
+  "base_version": "1.5.26",
+  "version": "1.5.26",
+  "channel": "stable",
+  "package_type": "code-only",
+  "download_url": null,
+  "sha256": null
+}
