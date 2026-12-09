@@ -1,9 +1,9 @@
 {
   "app_id": "kbl-flavios-endividamento",
   "base_version": "1.5.26",
-  "version": "1.5.30",
+  "version": "1.5.31",
   "channel": "stable",
   "package_type": "code-only",
-  "download_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/downloads/kbl-flavios-endividamento/1.5.30/KBL_Endividamento_v1.5.30_Atualizacao.zip",
-  "sha256": "49d95d520c8388a53d95746af6b0daf9a5ef2d0083fe29a01b56ce5cdf440539"
+  "download_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/downloads/kbl-flavios-endividamento/1.5.31/KBL_Endividamento_v1.5.31_Atualizacao.zip",
+  "sha256": "642cf8364f3c109dd3543b1c07842a025e12f17763dfe49c0b272a10e6c74073"
 }
