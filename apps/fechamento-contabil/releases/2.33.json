@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "app_id": "fechamento-contabil",
+  "name": "KBL Fechamento Contábil",
+  "channel": "stable",
+  "version": "2.33",
+  "published": true,
+  "download_url": "",
+  "sha256": "81d72198f423f362e17d8e24bfe937730a2014e93b1645e9548ef44f599cd89b",
+  "file_name": "KBL_Fechamento_Contabil_v2_33_Distribuicao.zip",
+  "published_at": "2026-12-15",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Distribuição de arquivos do OneDrive: modo assistido por padrão e automático opcional por empresa.",
+    "Classificação PPC por nome e conteúdo, regras personalizadas, ZIP com original preservado, duplicidade por hash e histórico reversível.",
+    "Escopo restrito à competência e às pastas vinculadas; não mexe em PPC já organizado nem na integração SECONCI.",
+    "Testes Windows aprovados; OneDrive e Acessórias reais não acessados."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/fechamento-contabil/2.33/KBL_Fechamento_Contabil_v2_33_Distribuicao.zip",
+    "auth": "github-cli"
+  }
+}
