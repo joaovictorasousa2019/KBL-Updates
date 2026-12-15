@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "app_id": "fechamento-contabil",
+  "name": "KBL Fechamento Contábil",
+  "channel": "stable",
+  "version": "2.34",
+  "published": true,
+  "download_url": "",
+  "sha256": "1505b0a8e173cfc33e955fe28b5c08f3874050758847b7d47852d09326187b2e",
+  "file_name": "KBL_Fechamento_Contabil_v2_34_Pastas.zip",
+  "published_at": "2026-12-15",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Suporte às estruturas Empresa/Ano/Mês e Ano/Empresa/Mês para todas as empresas.",
+    "Origem OneDrive e destino PPC no servidor podem ser vinculados separadamente; cópia preserva os originais.",
+    "Competência, configurações de e-mail, histórico e integração SECONCI preservados.",
+    "Testes Windows e regressões aprovados; rede real não acessada."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/fechamento-contabil/2.34/KBL_Fechamento_Contabil_v2_34_Pastas.zip",
+    "auth": "github-cli"
+  }
+}
