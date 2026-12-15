@@ -3,25 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.29",
+  "version": "2.30",
   "published": true,
   "download_url": "",
-  "sha256": "59b1bd83cfe69573969dcb1897d1df4eaa992b049bdcf401dd188319416f7f25",
-  "file_name": "KBL_Fechamento_Contabil_v2_29_Acessorias.zip",
-  "published_at": "2026-12-15T17:15:00Z",
+  "sha256": "fa649b4227dc03b53d4861dabce560975c79d42b17c81c2a9f67a7838ee9e1ff",
+  "file_name": "KBL_Fechamento_Contabil_v2_30_PastaServidor.zip",
+  "published_at": "2026-12-15",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Canal E-mail ou Acessórias exclusivo para SECONCI.",
-    "Download automático de anexos, competência e pasta Contábil vinculada; sem sobrescrever arquivos existentes.",
-    "Configurações e automações das APLIC e demais empresas preservadas; não modifica os modelos de e-mail.",
-    "Token Acessórias local protegido no Windows; API e Outlook reais não executados.",
-    "Testes automatizados de integração simulada, regressão de e-mail e interface Windows aprovados."
+    "SECONCI: aceita vínculo Ano/Seconci/Mês no servidor de rede e identifica automaticamente o mês e ano da competência.",
+    "Anexos gravados na pasta mensal existente, sem criar pasta Contábil no servidor.",
+    "Padrão OneDrive e parâmetros de e-mail preservados.",
+    "Testes de regressão e download simulado aprovados; acesso real à unidade de rede e API não executado."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.29/KBL_Fechamento_Contabil_v2_29_Acessorias.zip",
+    "path": "packages/fechamento-contabil/2.30/KBL_Fechamento_Contabil_v2_30_PastaServidor.zip",
     "auth": "github-cli"
   }
 }
