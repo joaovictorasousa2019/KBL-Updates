@@ -1,24 +1,25 @@
 {
   "schema_version": 3,
   "app_id": "conciliador-contabil",
-  "name": "KBL Conciliador Contábil",
+  "name": "KBL Conciliação de Saldos",
   "channel": "stable",
-  "version": "3.23.12",
+  "version": "4.0.0",
   "published": true,
   "download_url": "",
-  "sha256": "18adcca9f3063ea260ab0d6abb3522da3b2423bd3df10414cd8222c4ba0ec37f",
-  "file_name": "KBL_Conciliador_Contabil_v3_23_12.zip",
-  "published_at": "2026-11-11T12:25:43Z",
+  "sha256": "f0da4855162f8c321c6ea7311c025743b431d33fe2e02c8f2a007c63de12bbde",
+  "file_name": "KBL_ConciliacaoSaldos_v4_0_0.zip",
+  "published_at": "2026-12-15T14:00:00Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Conciliação de Clientes pelo Razão com NF, cliente, parcelas, estornos, adiantamentos e devoluções.",
-    "Excel de quatro abas com opção de incluir vínculos provisórios. A exportação mantém a conciliação ativa separada das hipóteses."
+    "Novo aplicativo Windows: clientes, fornecedores e adiantamentos, importação de razão Domínio, vínculos parciais e composição de saldos anteriores.",
+    "Base SQLite local nova; dados da versão anterior não são migrados automaticamente.",
+    "Motor, importação de exemplo XLSX, abertura da janela e instalação/desinstalação Windows testados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/conciliador-contabil/3.23.12/KBL_Conciliador_Contabil_v3_23_12.zip",
+    "path": "packages/conciliador-contabil/4.0.0/KBL_ConciliacaoSaldos_v4_0_0.zip",
     "auth": "github-cli"
   }
 }
