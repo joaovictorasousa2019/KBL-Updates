@@ -17,11 +17,6 @@
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/composicao-saldos/version.json?v=81"
     },
     {
-      "app_id": "conciliador-contabil",
-      "name": "KBL Conciliação de Saldos",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/conciliador-contabil/version.json?v=4.0.0"
-    },
-    {
       "app_id": "fechamento-contabil",
       "name": "KBL Fechamento Contábil",
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/version.json?v=2.28"
@@ -48,5 +43,5 @@
     "visibility": "private",
     "auth": "github-cli"
   },
-  "revision": "2026-12-15-conciliador-contabil-v4.0.0"
+  "revision": "2026-12-15-remove-conciliador-contabil"
 }
