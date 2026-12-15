@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.31",
+  "version": "2.32",
   "published": true,
   "download_url": "",
-  "sha256": "63914ad726e32b95062b459fcd8131b173c812daefd5d6537359987df8ed8fa9",
-  "file_name": "KBL_Fechamento_Contabil_v2_31_PPC.zip",
+  "sha256": "cd6aa805d65a0738381af8520f81765c4cdc3e6533311c6bb079b6126e45287a",
+  "file_name": "KBL_Fechamento_Contabil_v2_32_Competencia.zip",
   "published_at": "2026-12-15",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "SECONCI: classificação automática dos anexos do Acessórias nas 17 categorias PPC por nome do arquivo e comentário.",
-    "Arquivos ambíguos permanecem na pasta mensal para revisão; arquivos idênticos existentes são preservados no local original.",
-    "Vínculos e configurações de e-mail das APLIC e demais empresas preservados.",
-    "Testes automatizados aprovados; acesso real ao Acessórias e unidade de rede não executado."
+    "SECONCI: sincronização automática e manual restritas à competência selecionada; nenhuma busca adicional por meses anteriores.",
+    "Botão e status identificam a competência consultada.",
+    "Classificação PPC, arquivos existentes, histórico, vínculos e parâmetros das APLIC preservados.",
+    "Testes automatizados aprovados; API real e rede do escritório não acessadas."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.31/KBL_Fechamento_Contabil_v2_31_PPC.zip",
+    "path": "packages/fechamento-contabil/2.32/KBL_Fechamento_Contabil_v2_32_Competencia.zip",
     "auth": "github-cli"
   }
 }
