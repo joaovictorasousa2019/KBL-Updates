@@ -19,7 +19,7 @@
     {
       "app_id": "fechamento-contabil",
       "name": "KBL Fechamento Contábil",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/version.json?v=2.30"
+      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/version.json?v=2.31"
     },
     {
       "app_id": "demonstracoes-financeiras",
@@ -43,5 +43,5 @@
     "visibility": "private",
     "auth": "github-cli"
   },
-  "revision": "2026-12-15-fechamento-2.30-servidor"
+  "revision": "2026-12-15-fechamento-2.31-ppc"
 }
