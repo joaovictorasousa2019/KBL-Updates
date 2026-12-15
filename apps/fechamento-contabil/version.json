@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.35",
+  "version": "2.36",
   "published": true,
   "download_url": "",
-  "sha256": "b38f306ae8cca138b4f14a53e6a0a9412be9f4259407a562b50988ddda9045fa",
-  "file_name": "KBL_Fechamento_Contabil_v2_35_Caminhos.zip",
+  "sha256": "253d98cdceffed0b28e454bf66288bfab572b0ec8db4e9ac811fd3a75e12faf6",
+  "file_name": "KBL_Fechamento_Contabil_v2_36_Grupos.zip",
   "published_at": "2026-12-15",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Correção de validação de caminhos mapeados e aliases Windows, preservando os vínculos originais.",
-    "Diagnóstico de origem/destino e competência; bloqueios de caminhos externos mantidos.",
-    "Distribuição OneDrive/PPC, configurações APLIC e integração SECONCI preservadas.",
+    "Suporte a Ano/Grupo/Empresa/Mês, incluindo Grupo Ephar e filiais, sem alterar os layouts anteriores.",
+    "Seletor de subpasta PPC distingue vínculo de destino externo e solicita confirmação da empresa e competência.",
+    "Origem OneDrive preservada; cópia para servidor e isolamento entre empresas testados.",
     "Testes Windows e regressões aprovados; rede real não acessada."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.35/KBL_Fechamento_Contabil_v2_35_Caminhos.zip",
+    "path": "packages/fechamento-contabil/2.36/KBL_Fechamento_Contabil_v2_36_Grupos.zip",
     "auth": "github-cli"
   }
 }
