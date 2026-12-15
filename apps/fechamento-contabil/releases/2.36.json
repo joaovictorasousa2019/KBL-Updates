@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "app_id": "fechamento-contabil",
+  "name": "KBL Fechamento Contábil",
+  "channel": "stable",
+  "version": "2.36",
+  "published": true,
+  "download_url": "",
+  "sha256": "253d98cdceffed0b28e454bf66288bfab572b0ec8db4e9ac811fd3a75e12faf6",
+  "file_name": "KBL_Fechamento_Contabil_v2_36_Grupos.zip",
+  "published_at": "2026-12-15",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Suporte a Ano/Grupo/Empresa/Mês, incluindo Grupo Ephar e filiais, sem alterar os layouts anteriores.",
+    "Seletor de subpasta PPC distingue vínculo de destino externo e solicita confirmação da empresa e competência.",
+    "Origem OneDrive preservada; cópia para servidor e isolamento entre empresas testados.",
+    "Testes Windows e regressões aprovados; rede real não acessada."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/fechamento-contabil/2.36/KBL_Fechamento_Contabil_v2_36_Grupos.zip",
+    "auth": "github-cli"
+  }
+}
