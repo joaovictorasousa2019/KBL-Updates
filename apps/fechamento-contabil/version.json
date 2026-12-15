@@ -3,25 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.28",
+  "version": "2.29",
   "published": true,
   "download_url": "",
-  "sha256": "c9cafb017bc850570d280e64a59d1898c91d4a887dbc785d833ede51c0fd19f0",
-  "file_name": "KBL_Fechamento_Contabil_v2_28_Frentes.zip",
-  "published_at": "2026-12-07T11:14:00Z",
+  "sha256": "59b1bd83cfe69573969dcb1897d1df4eaa992b049bdcf401dd188319416f7f25",
+  "file_name": "KBL_Fechamento_Contabil_v2_29_Acessorias.zip",
+  "published_at": "2026-12-15T17:15:00Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Minha carteira mantém o fechamento, documentos e baixas originais.",
-    "Meu dia consolida as atividades da carteira, apoios e projetos; bloqueios separados.",
-    "Apoio operacional e projetos com cadastro, prazo, prioridade, horas e situação; não alteram os indicadores da carteira.",
-    "Produtividade por frente e competência, com exportação CSV para Excel.",
-    "Testes automatizados aprovados; Outlook real e envio real não executados."
+    "Canal E-mail ou Acessórias exclusivo para SECONCI.",
+    "Download automático de anexos, competência e pasta Contábil vinculada; sem sobrescrever arquivos existentes.",
+    "Configurações e automações das APLIC e demais empresas preservadas; não modifica os modelos de e-mail.",
+    "Token Acessórias local protegido no Windows; API e Outlook reais não executados.",
+    "Testes automatizados de integração simulada, regressão de e-mail e interface Windows aprovados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.28/KBL_Fechamento_Contabil_v2_28_Frentes.zip",
+    "path": "packages/fechamento-contabil/2.29/KBL_Fechamento_Contabil_v2_29_Acessorias.zip",
     "auth": "github-cli"
   }
 }
