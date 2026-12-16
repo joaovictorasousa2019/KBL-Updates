@@ -3,28 +3,28 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "published": true,
   "download_url": "",
-  "sha256": "d6dd4a05804f550add24acee87f027bc157e23880e6d5eb3e3afaa9e75afa201",
-  "file_name": "KBL_Inteligencia_Contabil_v0_3_0_Hub.zip",
+  "sha256": "f2efb40f1580c3ba273934415514879e14f1a7e1e762aa78ed4e44e500f29e9f",
+  "file_name": "KBL_Inteligencia_Contabil_v0_4_0_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Interface redesenhada: menu lateral, painel de chat, atalhos, seletor de contexto e configurações.",
-    "Tabelas de respostas formatadas e rascunhos separados por contexto.",
-    "Motores contábeis, autenticação e banco de dados local preservados. Laboratório fictício; 11 testes aprovados."
+    "Inteligente por padrão: Luna para extração simples, Sol para análise contábil, Astra somente mediante escolha e autorização explícitas.",
+    "Contexto seletivo e orçamento de caracteres; cobertura de evidências e estimativa de créditos antes de cada envio.",
+    "Limite estimado configurável, auditoria dos tokens informados pelo provedor, sem repetição automática; 19 testes aprovados. Laboratório exclusivamente fictício."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/0.3.0/KBL_Inteligencia_Contabil_v0_3_0_Hub.zip",
+    "path": "packages/inteligencia-contabil/0.4.0/KBL_Inteligencia_Contabil_v0_4_0_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Laboratório pessoal de IA contábil, chat, documentos e conciliação fictícia.",
