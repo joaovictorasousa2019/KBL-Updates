@@ -35,6 +35,11 @@
       "app_id": "kbl-agenda",
       "name": "KBL Agenda",
       "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/kbl-agenda/version.json?v=1.6.19"
+    },
+    {
+      "app_id": "inteligencia-contabil",
+      "name": "KBL Inteligência Contábil",
+      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/inteligencia-contabil/version.json?v=0.2.0"
     }
   ],
   "package_repository": {
@@ -43,5 +48,5 @@
     "visibility": "private",
     "auth": "github-cli"
   },
-  "revision": "2026-12-15-fechamento-2.36-grupos"
+  "revision": "2026-12-16-inteligencia-contabil-0.2.0"
 }
