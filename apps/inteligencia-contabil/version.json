@@ -3,28 +3,28 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "published": true,
   "download_url": "",
-  "sha256": "a5923fa443cbaf84df799cfed9b7ad331c3330b4d1f233711888f836bc5143d2",
-  "file_name": "KBL_Inteligencia_Contabil_v0_5_1_Hub.zip",
+  "sha256": "ac1220db94ced26ae8504a1f361a235825d99ecec5bac90a18dadb24515a6770",
+  "file_name": "KBL_Inteligencia_Contabil_v0_5_2_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Importação local do plano bruto: XLSX/XLS/XLSM/CSV/TXT/HTML, cabeçalhos deslocados ou divididos, páginas repetidas e HTML salvo como XLS.",
-    "Validação do código reduzido, classificação, descrição, natureza e A/S; versão anterior preservada em caso de ambiguidade.",
-    "35 testes aprovados; regressão do plano organizado da Sanusphar: 794 contas. Formatos brutos simulados; relatório original e Windows ainda pendentes."
+    "Suporte ao relatório bruto Domínio com colunas Código, T, Classificação, Nome e Grau, alinhamentos deslocados e nomes indentados.",
+    "T=S para sintéticas; T vazio para analíticas somente neste leiaute reconhecido, com validação de grau e hierarquia. Natureza não fornecida fica vazia.",
+    "39 testes aprovados; importação e persistência validadas no arquivo original com 799 contas, 582 analíticas e 217 sintéticas."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/0.5.1/KBL_Inteligencia_Contabil_v0_5_1_Hub.zip",
+    "path": "packages/inteligencia-contabil/0.5.2/KBL_Inteligencia_Contabil_v0_5_2_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "0.5.1",
+    "version": "0.5.2",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Cadastro permanente por empresa, plano versionado, documentos e revisão contábil local; laboratório de IA fictício.",
