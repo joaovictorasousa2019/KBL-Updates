@@ -3,28 +3,28 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "published": true,
   "download_url": "",
-  "sha256": "dced94022ac194b00943bcd215256477b922fee74e0fd98835e40166c944dd46",
-  "file_name": "KBL_Inteligencia_Contabil_v0_5_0_Hub.zip",
+  "sha256": "a5923fa443cbaf84df799cfed9b7ad331c3330b4d1f233711888f836bc5143d2",
+  "file_name": "KBL_Inteligencia_Contabil_v0_5_1_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Cadastro permanente por empresa, plano de contas e centros de custos versionados.",
-    "Pastas mensais, documentos e decisões permanentes, revisão de fechamento e conciliação CSV local.",
-    "Propostas de lançamentos com validação e exportação de espelho; IA online exclusiva para laboratório fictício. 27 testes aprovados."
+    "Importação local do plano bruto: XLSX/XLS/XLSM/CSV/TXT/HTML, cabeçalhos deslocados ou divididos, páginas repetidas e HTML salvo como XLS.",
+    "Validação do código reduzido, classificação, descrição, natureza e A/S; versão anterior preservada em caso de ambiguidade.",
+    "35 testes aprovados; regressão do plano organizado da Sanusphar: 794 contas. Formatos brutos simulados; relatório original e Windows ainda pendentes."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/0.5.0/KBL_Inteligencia_Contabil_v0_5_0_Hub.zip",
+    "path": "packages/inteligencia-contabil/0.5.1/KBL_Inteligencia_Contabil_v0_5_1_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Cadastro permanente por empresa, plano versionado, documentos e revisão contábil local; laboratório de IA fictício.",
