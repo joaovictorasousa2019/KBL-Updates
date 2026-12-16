@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "app_id": "inteligencia-contabil",
+  "name": "KBL Inteligência Contábil",
+  "channel": "stable",
+  "version": "0.2.0",
+  "published": true,
+  "download_url": "",
+  "sha256": "29ec28402f4a668114e09d6b5dda5070f75b73eb6a9b938a07b8f9638974218f",
+  "file_name": "KBL_Inteligencia_Contabil_v0_2_0_Hub.zip",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Laboratório pessoal: chat contábil com ChatGPT, leitura de documentos fictícios e memória contextual.",
+    "Interface renovada, isolamento por empresa/competência, conciliação local e auditoria.",
+    "Inicialização via app.pyw sem console; exportação de espelho CSV, sem importação Domínio."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/inteligencia-contabil/0.2.0/KBL_Inteligencia_Contabil_v0_2_0_Hub.zip",
+    "auth": "github-cli"
+  },
+  "hub": {
+    "app_id": "inteligencia-contabil",
+    "name": "KBL Inteligência Contábil",
+    "version": "0.2.0",
+    "entry": "app.pyw",
+    "entrypoint": "app.pyw",
+    "description": "Laboratório pessoal de IA contábil, chat, documentos e conciliação fictícia.",
+    "category": "Coleta e fechamento",
+    "slogan": "Transformando decisões em legado.",
+    "window_title": "KBL | Inteligência Contábil",
+    "data_directory": "%LOCALAPPDATA%\\KBLAccounting\\InteligenciaContabil",
+    "status_file": "%APPDATA%\\KBLAccounting\\Hub\\status\\inteligencia-contabil.json"
+  },
+  "published_at": "2026-12-16"
+}
