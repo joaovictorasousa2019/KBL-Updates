@@ -3,29 +3,28 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "published": true,
   "download_url": "",
-  "sha256": "30b7741d9986298bfd0ffc5876aff1b433bd3d67c346d6204bc206c54172c90d",
-  "file_name": "KBL_Inteligencia_Contabil_v1_0_1_Hub.zip",
+  "sha256": "76759405f5aa138d2d986a73f678aeaa7716628f64385cbc58445b48955a4b1b",
+  "file_name": "KBL_Inteligencia_Contabil_v1_0_2_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Correção de consumo: contexto reduzido, até quatro ações por chamada, consulta paginada de pendências e candidatos locais.",
-    "Pausa por orçamento com consumo estimado explícito e retomada mediante nova autorização, sem repetição das chamadas anteriores quando as evidências são idênticas.",
-    "Balancetes de outras competências com identificação no nome não são lidos; documentos relevantes continuam sujeitos à validação de cabeçalho.",
-    "94 testes executados com sucesso (inclui 7 repetidos pelo carregador); testes de IA simulados. Fechamento integral e TXT Domínio ainda não homologados."
+    "Leitura de XLS Domínio com BOF deslocado corrigida em memória; xlrd processa os registros suportados sem modificar o original.",
+    "Vinculação direta de fontes por empresa/competência; conferência local sem IA; nenhuma chamada ChatGPT se a coleta não fornecer dados estruturados.",
+    "Teste com sete relatórios reais e totais fiscais conferidos. 90 testes automatizados executados com sucesso; 8 omitidos por falta de display/dependência no ambiente. Fechamento integral, Windows e TXT Domínio não homologados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/1.0.1/KBL_Inteligencia_Contabil_v1_0_1_Hub.zip",
+    "path": "packages/inteligencia-contabil/1.0.2/KBL_Inteligencia_Contabil_v1_0_2_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Agente ChatGPT com ferramentas locais de fechamento, plano permanente e evidências.",
