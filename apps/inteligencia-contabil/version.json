@@ -3,28 +3,29 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "published": true,
   "download_url": "",
-  "sha256": "a0c06c447cf129a2922ce1357d016a3d2ef4260c6b96917a1bc0506905ba2120",
-  "file_name": "KBL_Inteligencia_Contabil_v0_6_0_Hub.zip",
+  "sha256": "10802b97188c56adf4498580b017b3ab88fa3d9b94e1e74f7286ba834fb21997",
+  "file_name": "KBL_Inteligencia_Contabil_v0_7_0_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Padrão visual oficial KBL: bordô e slogan; menu com quatro áreas e abas secundárias.",
-    "Sincronização local somente leitura da carteira ativa do KBL Fechamento Contábil 2.36, sem duplicar cadastros; vínculos mensais reaproveitados quando inequívocos.",
-    "45 testes aprovados; plano bruto Sanusphar: 799 contas. IA online restrita ao laboratório fictício. Banco real do usuário e Windows ainda a validar."
+    "Memórias contábeis iniciais por empresa, sincronizadas localmente sem duplicação ou sobrescrita.",
+    "Sessão OAuth protegida por DPAPI do Windows, renovação de tokens e recuperação automática; novo login inicial necessário.",
+    "Backup SQLite diário e por versão, exportação manual e restauração com cópia anterior; credenciais excluídas.",
+    "55 testes aprovados; renovação simulada e Windows/login real pendentes. IA online restrita ao laboratório fictício."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/0.6.0/KBL_Inteligencia_Contabil_v0_6_0_Hub.zip",
+    "path": "packages/inteligencia-contabil/0.7.0/KBL_Inteligencia_Contabil_v0_7_0_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Carteira integrada ao Fechamento, plano permanente, documentos e revisão local.",
