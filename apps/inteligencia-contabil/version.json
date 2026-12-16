@@ -3,28 +3,29 @@
   "app_id": "inteligencia-contabil",
   "name": "KBL Inteligência Contábil",
   "channel": "stable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "published": true,
   "download_url": "",
-  "sha256": "aff12de6a0af2f6089d21082218970292185d72ec35e3f2905ccb39b16952457",
-  "file_name": "KBL_Inteligencia_Contabil_v1_0_0_Hub.zip",
+  "sha256": "30b7741d9986298bfd0ffc5876aff1b433bd3d67c346d6204bc206c54172c90d",
+  "file_name": "KBL_Inteligencia_Contabil_v1_0_1_Hub.zip",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "ChatGPT como único provedor; autorização de dados reais separada do login; orquestrador de ferramentas e propostas para revisão.",
-    "Base anterior, relatórios brutos do Domínio, pastas fiscais por estabelecimento e baixas documentadas da folha anterior.",
-    "83 testes automatizados reportados na preparação; ciclo de IA simulado. Fechamento integral real, Windows e TXT Domínio ainda não homologados."
+    "Correção de consumo: contexto reduzido, até quatro ações por chamada, consulta paginada de pendências e candidatos locais.",
+    "Pausa por orçamento com consumo estimado explícito e retomada mediante nova autorização, sem repetição das chamadas anteriores quando as evidências são idênticas.",
+    "Balancetes de outras competências com identificação no nome não são lidos; documentos relevantes continuam sujeitos à validação de cabeçalho.",
+    "94 testes executados com sucesso (inclui 7 repetidos pelo carregador); testes de IA simulados. Fechamento integral e TXT Domínio ainda não homologados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/inteligencia-contabil/1.0.0/KBL_Inteligencia_Contabil_v1_0_0_Hub.zip",
+    "path": "packages/inteligencia-contabil/1.0.1/KBL_Inteligencia_Contabil_v1_0_1_Hub.zip",
     "auth": "github-cli"
   },
   "hub": {
     "app_id": "inteligencia-contabil",
     "name": "KBL Inteligência Contábil",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "entry": "app.pyw",
     "entrypoint": "app.pyw",
     "description": "Agente ChatGPT com ferramentas locais de fechamento, plano permanente e evidências.",
