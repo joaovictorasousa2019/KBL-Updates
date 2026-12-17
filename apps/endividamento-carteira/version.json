@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "app_id": "endividamento-carteira",
+  "name": "KBL Endividamento Carteira",
+  "channel": "stable",
+  "version": "2.0.2",
+  "published": true,
+  "download_url": "",
+  "sha256": "4171815b72930060b37b859b33e217a257f02cf53774e8245966b29b1adf63ce",
+  "file_name": "KBL_Endividamento_Carteira_v2.0.2_Hub.zip",
+  "published_at": "2026-12-17T17:25:32Z",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Exportação baseada no modelo original com saldos e encargos projetados por parcela, fórmulas e status de quitação atualizados.",
+    "Ícone personalizado do executável, atalho e instalador Windows.",
+    "Atualização pelo KBL Hub, base local por empresa e repositório privado independente. Teste de instalação e funcionamento aprovado."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Endividamento-Carteira",
+    "path": "packages/endividamento-carteira/2.0.2/KBL_Endividamento_Carteira_v2.0.2_Hub.zip",
+    "auth": "github-cli"
+  },
+  "installer": {
+    "repository": "joaovictorasousa2019/KBL-Endividamento-Carteira",
+    "tag": "carteira-v2.0.2-build-50113088235",
+    "file_name": "KBL_Endividamento_Carteira_v2.0.2_INSTALADOR.zip",
+    "sha256": "ecd8dd1dbfa533552b8286568c1af28a977820788b8af83bbbc10ffff71cb1a4"
+  },
+  "hub": {
+    "schema_version": 2,
+    "id": "endividamento-carteira",
+    "app_id": "endividamento-carteira",
+    "name": "KBL Endividamento Carteira",
+    "version": "2.0.2",
+    "entry": "KBL_Endividamento_Carteira.exe",
+    "category": "Contábil",
+    "description": "Controle de parcelamentos, empréstimos e financiamentos por empresa.",
+    "singleton": true,
+    "single_instance": true,
+    "supports_health": false,
+    "supports_close": false,
+    "supports_background": false,
+    "window_title": "KBL Gestão de Endividamento – Carteira",
+    "slogan": "Transformando decisões em legado."
+  }
+}
