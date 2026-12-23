@@ -3,37 +3,36 @@
   "app_id": "endividamento-carteira",
   "name": "KBL Endividamento Carteira",
   "channel": "stable",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "published": true,
   "download_url": "",
-  "sha256": "1559ec230ecc6e8c3a62e71a458bb1ad8351491680944e7e83747865b55946ff",
-  "file_name": "KBL_Endividamento_Carteira_v2.0.3_Hub.zip",
-  "published_at": "2026-12-23T14:47:29Z",
+  "sha256": "8f6252d31d954d318177bd091ead44dfc7f53a5498b456c920cea63b52b9c7e5",
+  "file_name": "KBL_Endividamento_Carteira_v2.0.4_Hub.zip",
+  "published_at": "2026-12-23T15:01:42Z",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Cadastro de financiamento exclusivamente de curto prazo sem contas PNC.",
-    "Cálculo de saldos e proteção de lançamentos sem contas configuradas.",
-    "Instalador e testes de funcionamento aprovados."
+    "Corrige sinais numéricos de saldos devedores e credores na importação Domínio.",
+    "Testes de regressão com contas 2, 1228 e 1229 e instalação aprovados."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Endividamento-Carteira",
-    "path": "packages/endividamento-carteira/2.0.3/KBL_Endividamento_Carteira_v2.0.3_Hub.zip",
+    "path": "packages/endividamento-carteira/2.0.4/KBL_Endividamento_Carteira_v2.0.4_Hub.zip",
     "auth": "github-cli"
   },
   "installer": {
     "repository": "joaovictorasousa2019/KBL-Endividamento-Carteira",
-    "tag": "carteira-v2.0.3-build-51359858424",
-    "file_name": "KBL_Endividamento_Carteira_v2.0.3_INSTALADOR.zip",
-    "sha256": "54b346e774c61ca050c55f5c0fa1f848e49042f3bc24dad8143e9bf3d2e957f6"
+    "tag": "carteira-v2.0.4-build-51362775750",
+    "file_name": "KBL_Endividamento_Carteira_v2.0.4_INSTALADOR.zip",
+    "sha256": "553970c586013811c06c14871de4613c6627ca2fc7ba1564c98049689c195d86"
   },
   "hub": {
     "schema_version": 2,
     "id": "endividamento-carteira",
     "app_id": "endividamento-carteira",
     "name": "KBL Endividamento Carteira",
-    "version": "2.0.3",
+    "version": "2.0.4",
     "entry": "KBL_Endividamento_Carteira.exe",
     "category": "Contábil",
     "description": "Controle de parcelamentos, empréstimos e financiamentos por empresa.",
