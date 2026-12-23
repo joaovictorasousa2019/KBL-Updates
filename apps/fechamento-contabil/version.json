@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.36",
+  "version": "2.37",
   "published": true,
   "download_url": "",
-  "sha256": "253d98cdceffed0b28e454bf66288bfab572b0ec8db4e9ac811fd3a75e12faf6",
-  "file_name": "KBL_Fechamento_Contabil_v2_36_Grupos.zip",
-  "published_at": "2026-12-15",
+  "sha256": "eeee1b7952efe37a0b5d2f02fa2921c41f8f6762ba59570f91ecf7392f6e59c9",
+  "file_name": "KBL_Fechamento_Contabil_v2_37_Piloto.zip",
+  "published_at": "2026-12-23",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Suporte a Ano/Grupo/Empresa/Mês, incluindo Grupo Ephar e filiais, sem alterar os layouts anteriores.",
-    "Seletor de subpasta PPC distingue vínculo de destino externo e solicita confirmação da empresa e competência.",
-    "Origem OneDrive preservada; cópia para servidor e isolamento entre empresas testados.",
-    "Testes Windows e regressões aprovados; rede real não acessada."
+    "Gestão de Processos: consulta pela API Acessórias usando o token existente.",
+    "Baixa assistida de etapas simples pela extensão KBL Acessórias, com confirmação no navegador.",
+    "Extensão incluída no pacote; instalar manualmente no Chrome/Edge conforme LEIA-ME.",
+    "Versão piloto publicada a pedido: baixa real no servidor ainda não validada. Conferir estado no Acessórias após o teste."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.36/KBL_Fechamento_Contabil_v2_36_Grupos.zip",
+    "path": "packages/fechamento-contabil/2.37/KBL_Fechamento_Contabil_v2_37_Piloto.zip",
     "auth": "github-cli"
   }
 }

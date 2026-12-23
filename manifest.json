@@ -19,7 +19,7 @@
     {
       "app_id": "fechamento-contabil",
       "name": "KBL Fechamento Contábil",
-      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/releases/2.36.json"
+      "manifest_url": "https://raw.githubusercontent.com/joaovictorasousa2019/KBL-Updates/main/apps/fechamento-contabil/releases/2.37.json"
     },
     {
       "app_id": "demonstracoes-financeiras",
@@ -53,5 +53,5 @@
     "visibility": "private",
     "auth": "github-cli"
   },
-  "revision": "2026-12-17-endividamento-carteira-2.0.2"
+  "revision": "2026-12-23-fechamento-contabil-2.37"
 }
