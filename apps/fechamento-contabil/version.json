@@ -3,25 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.39",
+  "version": "2.40",
   "published": true,
   "download_url": "",
-  "sha256": "478192ad940667a3836b4eb8ef8e874b9fe17dda4f1c89dc7a72ec31a4c769c8",
-  "file_name": "KBL_Fechamento_Contabil_v2_39.zip",
+  "sha256": "513f09384788cecc7929b4261536f7c3b1ba667aa98d45e370a39389d2e6786c",
+  "file_name": "KBL_Fechamento_Contabil_v2_40.zip",
   "published_at": "2026-12-23",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Processos Acessórias: baixa automática após conclusão no KBL por extensão 2.0.0, com pareamento local único.",
-    "Consulta da API a cada 5 minutos, sincronização de etapas concluídas, alerta de sessão expirada e retomada após login.",
-    "Responde Não aos desdobramentos de Compliance e Auditoria quando as revisões correspondentes estiverem concluídas no KBL.",
-    "Bloqueios de duplicidade, competência, sessão e tentativa incerta; confirmação pela API. Integração anterior de documentos preservada.",
-    "Testes simulados aprovados; validar pareamento e execução real no Windows/Chrome."
+    "Consulta todas as empresas ativas e competências com etapas concluídas no KBL.",
+    "Normaliza razão social, mantém validação de CNPJ e bloqueia processos vinculados em duplicidade.",
+    "Diagnóstico por empresa e competência: concluídas, OK, pendentes, fila e ausência de correspondência.",
+    "Extensão 2.0.0 preservada; Não em Compliance/Auditoria, alertas de sessão e confirmação via API.",
+    "Testes simulados de geração de fila e extensão concluídos; execução real no Windows/Chrome ainda a confirmar."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.39/KBL_Fechamento_Contabil_v2_39.zip",
+    "path": "packages/fechamento-contabil/2.40/KBL_Fechamento_Contabil_v2_40.zip",
     "auth": "github-cli"
   }
 }
