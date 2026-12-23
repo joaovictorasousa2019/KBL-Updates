@@ -3,24 +3,24 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.37",
+  "version": "2.38",
   "published": true,
   "download_url": "",
-  "sha256": "eeee1b7952efe37a0b5d2f02fa2921c41f8f6762ba59570f91ecf7392f6e59c9",
-  "file_name": "KBL_Fechamento_Contabil_v2_37_Piloto.zip",
+  "sha256": "ca9ff901adcacd9802ea48c9f0381bbd371c7c31f69e6e127516829d78464a97",
+  "file_name": "KBL_Fechamento_Contabil_v2_38.zip",
   "published_at": "2026-12-23",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Gestão de Processos: consulta pela API Acessórias usando o token existente.",
-    "Baixa assistida de etapas simples pela extensão KBL Acessórias, com confirmação no navegador.",
-    "Extensão incluída no pacote; instalar manualmente no Chrome/Edge conforme LEIA-ME.",
-    "Versão piloto publicada a pedido: baixa real no servidor ainda não validada. Conferir estado no Acessórias após o teste."
+    "Vínculos explícitos entre tarefas KBL e nomes reais do Acessórias para o roteiro Ephar.",
+    "Selecionar concluídas no KBL reúne etapas simples pendentes correspondentes, sem dispensas ou ambiguidade.",
+    "Extensão 1.1.0 normaliza acentos, maiúsculas, pontuação e aliases verificados; confirmação no navegador continua obrigatória.",
+    "Testes de correspondência aprovados; a baixa real ainda requer verificação no Acessórias. Recarregue a extensão atualizada."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.37/KBL_Fechamento_Contabil_v2_37_Piloto.zip",
+    "path": "packages/fechamento-contabil/2.38/KBL_Fechamento_Contabil_v2_38.zip",
     "auth": "github-cli"
   }
 }

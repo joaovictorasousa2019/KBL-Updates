@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "app_id": "fechamento-contabil",
+  "name": "KBL Fechamento Contábil",
+  "channel": "stable",
+  "version": "2.38",
+  "published": true,
+  "download_url": "",
+  "sha256": "ca9ff901adcacd9802ea48c9f0381bbd371c7c31f69e6e127516829d78464a97",
+  "file_name": "KBL_Fechamento_Contabil_v2_38.zip",
+  "published_at": "2026-12-23",
+  "min_updater_version": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Vínculos explícitos entre tarefas KBL e nomes reais do Acessórias para o roteiro Ephar.",
+    "Selecionar concluídas no KBL reúne etapas simples pendentes correspondentes, sem dispensas ou ambiguidade.",
+    "Extensão 1.1.0 normaliza acentos, maiúsculas, pontuação e aliases verificados; confirmação no navegador continua obrigatória.",
+    "Testes de correspondência aprovados; a baixa real ainda requer verificação no Acessórias. Recarregue a extensão atualizada."
+  ],
+  "package": {
+    "provider": "github-private-repo",
+    "repository": "joaovictorasousa2019/KBL-Apps",
+    "path": "packages/fechamento-contabil/2.38/KBL_Fechamento_Contabil_v2_38.zip",
+    "auth": "github-cli"
+  }
+}
