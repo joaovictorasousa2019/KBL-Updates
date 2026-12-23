@@ -3,24 +3,25 @@
   "app_id": "fechamento-contabil",
   "name": "KBL Fechamento Contábil",
   "channel": "stable",
-  "version": "2.38",
+  "version": "2.39",
   "published": true,
   "download_url": "",
-  "sha256": "ca9ff901adcacd9802ea48c9f0381bbd371c7c31f69e6e127516829d78464a97",
-  "file_name": "KBL_Fechamento_Contabil_v2_38.zip",
+  "sha256": "478192ad940667a3836b4eb8ef8e874b9fe17dda4f1c89dc7a72ec31a4c769c8",
+  "file_name": "KBL_Fechamento_Contabil_v2_39.zip",
   "published_at": "2026-12-23",
   "min_updater_version": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Vínculos explícitos entre tarefas KBL e nomes reais do Acessórias para o roteiro Ephar.",
-    "Selecionar concluídas no KBL reúne etapas simples pendentes correspondentes, sem dispensas ou ambiguidade.",
-    "Extensão 1.1.0 normaliza acentos, maiúsculas, pontuação e aliases verificados; confirmação no navegador continua obrigatória.",
-    "Testes de correspondência aprovados; a baixa real ainda requer verificação no Acessórias. Recarregue a extensão atualizada."
+    "Processos Acessórias: baixa automática após conclusão no KBL por extensão 2.0.0, com pareamento local único.",
+    "Consulta da API a cada 5 minutos, sincronização de etapas concluídas, alerta de sessão expirada e retomada após login.",
+    "Responde Não aos desdobramentos de Compliance e Auditoria quando as revisões correspondentes estiverem concluídas no KBL.",
+    "Bloqueios de duplicidade, competência, sessão e tentativa incerta; confirmação pela API. Integração anterior de documentos preservada.",
+    "Testes simulados aprovados; validar pareamento e execução real no Windows/Chrome."
   ],
   "package": {
     "provider": "github-private-repo",
     "repository": "joaovictorasousa2019/KBL-Apps",
-    "path": "packages/fechamento-contabil/2.38/KBL_Fechamento_Contabil_v2_38.zip",
+    "path": "packages/fechamento-contabil/2.39/KBL_Fechamento_Contabil_v2_39.zip",
     "auth": "github-cli"
   }
 }
